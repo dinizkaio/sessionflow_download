@@ -120,16 +120,6 @@
    "largura": 1080,
    "altura": 1178
   },
-  "pagina_agendamento": {
-   "larguras": [
-    480,
-    800,
-    1080
-   ],
-   "reserva": 800,
-   "largura": 1080,
-   "altura": 1190
-  },
   "agenda_online": {
    "larguras": [
     480,
@@ -169,6 +159,36 @@
    "reserva": 800,
    "largura": 1080,
    "altura": 1127
+  },
+  "pagina_tres_telas": {
+   "larguras": [
+    640,
+    1100,
+    1600
+   ],
+   "reserva": 1100,
+   "largura": 1600,
+   "altura": 1175
+  },
+  "pagina_horarios_livres": {
+   "larguras": [
+    640,
+    1100,
+    1600
+   ],
+   "reserva": 1100,
+   "largura": 1600,
+   "altura": 1149
+  },
+  "pagina_o_link": {
+   "larguras": [
+    640,
+    1100,
+    1600
+   ],
+   "reserva": 1100,
+   "largura": 1600,
+   "altura": 1101
   }
  },
  "en": {
@@ -292,16 +312,6 @@
    "largura": 1080,
    "altura": 1184
   },
-  "pagina_agendamento": {
-   "larguras": [
-    480,
-    800,
-    1080
-   ],
-   "reserva": 800,
-   "largura": 1080,
-   "altura": 1196
-  },
   "agenda_online": {
    "larguras": [
     480,
@@ -341,6 +351,36 @@
    "reserva": 800,
    "largura": 1080,
    "altura": 1127
+  },
+  "pagina_tres_telas": {
+   "larguras": [
+    640,
+    1100,
+    1600
+   ],
+   "reserva": 1100,
+   "largura": 1600,
+   "altura": 1175
+  },
+  "pagina_horarios_livres": {
+   "larguras": [
+    640,
+    1100,
+    1600
+   ],
+   "reserva": 1100,
+   "largura": 1600,
+   "altura": 1145
+  },
+  "pagina_o_link": {
+   "larguras": [
+    640,
+    1100,
+    1600
+   ],
+   "reserva": 1100,
+   "largura": 1600,
+   "altura": 1101
   }
  },
  "es": {
@@ -464,16 +504,6 @@
    "largura": 1080,
    "altura": 1178
   },
-  "pagina_agendamento": {
-   "larguras": [
-    480,
-    800,
-    1080
-   ],
-   "reserva": 800,
-   "largura": 1080,
-   "altura": 1190
-  },
   "agenda_online": {
    "larguras": [
     480,
@@ -513,6 +543,36 @@
    "reserva": 800,
    "largura": 1080,
    "altura": 1127
+  },
+  "pagina_tres_telas": {
+   "larguras": [
+    640,
+    1100,
+    1600
+   ],
+   "reserva": 1100,
+   "largura": 1600,
+   "altura": 1175
+  },
+  "pagina_horarios_livres": {
+   "larguras": [
+    640,
+    1100,
+    1600
+   ],
+   "reserva": 1100,
+   "largura": 1600,
+   "altura": 1148
+  },
+  "pagina_o_link": {
+   "larguras": [
+    640,
+    1100,
+    1600
+   ],
+   "reserva": 1100,
+   "largura": 1600,
+   "altura": 1098
   }
  }
 }
