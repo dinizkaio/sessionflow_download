@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://getsessionflow.app/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/en/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/es/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/"/>
@@ -266,7 +266,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/novidades/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/novidades/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/novedades/"/>
@@ -274,15 +274,23 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/blog/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/blog/"/>
   </url>
   <url>
+    <loc>https://getsessionflow.app/blog/como-cobrar-aluno-de-personal-trainer/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/como-cobrar-aluno-de-personal-trainer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/how-to-bill-personal-training-clients/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/como-cobrar-a-alumnos-de-entrenamiento-personal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/blog/how-to-bill-personal-training-clients/"/>
+  </url>
+  <url>
     <loc>https://getsessionflow.app/blog/mensalidade-de-aula-particular/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/mensalidade-de-aula-particular/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/how-to-bill-tutoring-clients/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/control-de-mensualidades-de-alumnos/"/>
@@ -290,7 +298,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/blog/recibo-de-psicologo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/recibo-de-psicologo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/superbill-for-therapists/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/recibo-de-honorarios-psicologo/"/>
@@ -298,7 +306,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/blog/controle-de-pagamento-de-pacientes/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/controle-de-pagamento-de-pacientes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/track-client-payments/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/control-de-pagos-de-pacientes/"/>
@@ -546,7 +554,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/en/whats-new/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/novidades/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/novedades/"/>
@@ -554,15 +562,23 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/en/blog/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/blog/"/>
   </url>
   <url>
+    <loc>https://getsessionflow.app/en/blog/how-to-bill-personal-training-clients/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/how-to-bill-personal-training-clients/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/como-cobrar-aluno-de-personal-trainer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/como-cobrar-a-alumnos-de-entrenamiento-personal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/blog/how-to-bill-personal-training-clients/"/>
+  </url>
+  <url>
     <loc>https://getsessionflow.app/en/blog/how-to-bill-tutoring-clients/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/how-to-bill-tutoring-clients/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/mensalidade-de-aula-particular/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/control-de-mensualidades-de-alumnos/"/>
@@ -570,7 +586,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/en/blog/superbill-for-therapists/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/superbill-for-therapists/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/recibo-de-psicologo/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/recibo-de-honorarios-psicologo/"/>
@@ -578,7 +594,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/en/blog/track-client-payments/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/track-client-payments/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/controle-de-pagamento-de-pacientes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/control-de-pagos-de-pacientes/"/>
@@ -826,7 +842,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/es/novedades/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/novidades/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/novedades/"/>
@@ -834,15 +850,23 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/es/blog/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/blog/"/>
   </url>
   <url>
+    <loc>https://getsessionflow.app/es/blog/como-cobrar-a-alumnos-de-entrenamiento-personal/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/como-cobrar-a-alumnos-de-entrenamiento-personal/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/como-cobrar-aluno-de-personal-trainer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/how-to-bill-personal-training-clients/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/blog/how-to-bill-personal-training-clients/"/>
+  </url>
+  <url>
     <loc>https://getsessionflow.app/es/blog/control-de-mensualidades-de-alumnos/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/control-de-mensualidades-de-alumnos/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/mensalidade-de-aula-particular/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/how-to-bill-tutoring-clients/"/>
@@ -850,7 +874,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/es/blog/recibo-de-honorarios-psicologo/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/recibo-de-honorarios-psicologo/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/recibo-de-psicologo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/superbill-for-therapists/"/>
@@ -858,7 +882,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/es/blog/control-de-pagos-de-pacientes/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/control-de-pagos-de-pacientes/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/controle-de-pagamento-de-pacientes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/track-client-payments/"/>
@@ -866,7 +890,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/privacidade/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/privacidade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/privacidad/"/>
@@ -874,7 +898,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/en/privacy/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/privacidade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/privacidad/"/>
@@ -882,7 +906,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/es/privacidad/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/privacidade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/privacidad/"/>
@@ -890,7 +914,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/termos/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/termos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/terminos/"/>
@@ -898,7 +922,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/en/terms/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/termos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/terminos/"/>
@@ -906,7 +930,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/es/terminos/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/termos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/terminos/"/>
@@ -914,7 +938,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/excluir-conta/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/excluir-conta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/delete-account/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/eliminar-cuenta/"/>
@@ -922,7 +946,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/en/delete-account/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/excluir-conta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/delete-account/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/eliminar-cuenta/"/>
@@ -930,7 +954,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/es/eliminar-cuenta/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/excluir-conta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/delete-account/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/eliminar-cuenta/"/>
