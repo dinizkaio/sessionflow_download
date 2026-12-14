@@ -189,6 +189,26 @@
    "reserva": 1100,
    "largura": 1600,
    "altura": 1101
+  },
+  "personal_cobranca": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 975
+  },
+  "personal_lembrete": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 933
   }
  },
  "en": {
@@ -381,6 +401,26 @@
    "reserva": 1100,
    "largura": 1600,
    "altura": 1101
+  },
+  "personal_cobranca": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 1012
+  },
+  "personal_lembrete": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 933
   }
  },
  "es": {
@@ -573,6 +613,26 @@
    "reserva": 1100,
    "largura": 1600,
    "altura": 1098
+  },
+  "personal_cobranca": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 975
+  },
+  "personal_lembrete": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 933
   }
  }
 }
