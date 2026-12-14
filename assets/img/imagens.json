@@ -209,6 +209,36 @@
    "reserva": 800,
    "largura": 1080,
    "altura": 933
+  },
+  "psi_cobranca": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 956
+  },
+  "recibo_modelo": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 1018
+  },
+  "aula_cobranca": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 976
   }
  },
  "en": {
@@ -421,6 +451,36 @@
    "reserva": 800,
    "largura": 1080,
    "altura": 933
+  },
+  "psi_cobranca": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 956
+  },
+  "recibo_modelo": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 1017
+  },
+  "aula_cobranca": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 939
   }
  },
  "es": {
@@ -633,6 +693,36 @@
    "reserva": 800,
    "largura": 1080,
    "altura": 933
+  },
+  "psi_cobranca": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 994
+  },
+  "recibo_modelo": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 1019
+  },
+  "aula_cobranca": {
+   "larguras": [
+    480,
+    800,
+    1080
+   ],
+   "reserva": 800,
+   "largura": 1080,
+   "altura": 975
   }
  }
 }
