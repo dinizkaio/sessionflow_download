@@ -7,6 +7,9 @@
   <meta name="description" content="Planilha ou Session Flow para a agenda e os pagamentos de quem atende com hora marcada: o que cada um faz bem, o tempo que pede e quando usar os dois.">
   <link rel="canonical" href="https://getsessionflow.app/blog/session-flow-ou-planilha/">
   <link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/session-flow-ou-planilha/">
+  <link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/session-flow-vs-spreadsheet/">
+  <link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/session-flow-o-planilla/">
+  <link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/blog/session-flow-vs-spreadsheet/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f6f1e8" media="(prefers-color-scheme: light)">
@@ -23,7 +26,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Session Flow ou planilha: quando cada um vale a pena">
   <meta property="og:locale" content="pt_BR">
-
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_LA">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico?v=345b626e13" sizes="32x32">
   <link rel="icon" href="/assets/icone-192.png?v=f119a6dfae" type="image/png" sizes="192x192">
@@ -45,7 +49,7 @@
       <a class="marca" href="/"><img src="/assets/icone-64.png?v=aee38176ff" alt="" width="36" height="36"><span class="nome">Session <em>Flow</em></span></a>
       <nav id="menu-do-site" aria-label="Menu"><ul class="menu"><li><a href="/agenda-online/">Agenda online</a></li><li><a href="/panorama/">Panorama</a></li><li><a href="/nuvem/">Nuvem</a></li><li><a href="/planos/">Planos</a></li><li><a href="/blog/">Blog</a></li><li><a href="/ajuda/">Ajuda</a></li></ul>
         <div class="menu-painel-extra">
-          <ul class="linguas" aria-label="Idioma"><li><a aria-current="page" href="/blog/session-flow-ou-planilha/" lang="pt-BR" title="Português"><span class="longo">Português</span><span class="curto">PT</span></a></li><li><a href="/en/" hreflang="en" lang="en" title="English" data-escolher-lingua="en"><span class="longo">English</span><span class="curto">EN</span></a></li><li><a href="/es/" hreflang="es" lang="es-419" title="Español" data-escolher-lingua="es"><span class="longo">Español</span><span class="curto">ES</span></a></li></ul>
+          <ul class="linguas" aria-label="Idioma"><li><a aria-current="page" href="/blog/session-flow-ou-planilha/" lang="pt-BR" title="Português"><span class="longo">Português</span><span class="curto">PT</span></a></li><li><a href="/en/blog/session-flow-vs-spreadsheet/" hreflang="en" lang="en" title="English" data-escolher-lingua="en"><span class="longo">English</span><span class="curto">EN</span></a></li><li><a href="/es/blog/session-flow-o-planilla/" hreflang="es" lang="es-419" title="Español" data-escolher-lingua="es"><span class="longo">Español</span><span class="curto">ES</span></a></li></ul>
           <div class="lojas selos">
           <a class="selo loja-ios" href="https://apps.apple.com/app/id6761916040"><img src="/assets/lojas/app-store-pt-br.svg" alt="Baixar na App Store" width="120" height="40"></a>
           <a class="selo loja-android" href="https://play.google.com/store/apps/details?id=com.sessionflow.sessions"><img src="/assets/lojas/google-play-pt-br.svg" alt="Disponível no Google Play" width="135" height="40"></a>
@@ -53,7 +57,7 @@
         </div>
       </nav>
       <div class="cabecalho-acoes">
-        <nav aria-label="Idioma"><ul class="linguas"><li><a aria-current="page" href="/blog/session-flow-ou-planilha/" lang="pt-BR" title="Português"><span class="longo">Português</span><span class="curto">PT</span></a></li><li><a href="/en/" hreflang="en" lang="en" title="English" data-escolher-lingua="en"><span class="longo">English</span><span class="curto">EN</span></a></li><li><a href="/es/" hreflang="es" lang="es-419" title="Español" data-escolher-lingua="es"><span class="longo">Español</span><span class="curto">ES</span></a></li></ul></nav>
+        <nav aria-label="Idioma"><ul class="linguas"><li><a aria-current="page" href="/blog/session-flow-ou-planilha/" lang="pt-BR" title="Português"><span class="longo">Português</span><span class="curto">PT</span></a></li><li><a href="/en/blog/session-flow-vs-spreadsheet/" hreflang="en" lang="en" title="English" data-escolher-lingua="en"><span class="longo">English</span><span class="curto">EN</span></a></li><li><a href="/es/blog/session-flow-o-planilla/" hreflang="es" lang="es-419" title="Español" data-escolher-lingua="es"><span class="longo">Español</span><span class="curto">ES</span></a></li></ul></nav>
         <a class="link-web" href="https://app.getsessionflow.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM9 20.5h6M12 16.5v4"/></svg>Versão web</a>
         <button type="button" class="botao-menu" aria-expanded="false" aria-controls="menu-do-site" data-abrir="Menu" data-fechar="Fechar"><svg class="icone-abrir" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icone-fechar" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg><span>Menu</span></button>
       </div>
@@ -109,6 +113,6 @@
       <p class="miudo">© 2026 Session Flow · App Store é uma marca da Apple Inc. Google Play é uma marca da Google LLC.</p>
     </div>
   </footer>
-  <script type="application/json" id="linguas-do-site">{"urls": {"pt": "/blog/session-flow-ou-planilha/"}, "lang": {"pt": "pt-BR", "en": "en", "es": "es-419"}, "sugestao": {"pt": {"texto": "Esta página também está em português.", "botao": "Ver em português", "fechar": "Fechar"}, "en": {"texto": "This page is also available in English.", "botao": "View in English", "fechar": "Close"}, "es": {"texto": "Esta página también está en español.", "botao": "Ver en español", "fechar": "Cerrar"}}}</script>
+  <script type="application/json" id="linguas-do-site">{"urls": {"pt": "/blog/session-flow-ou-planilha/", "en": "/en/blog/session-flow-vs-spreadsheet/", "es": "/es/blog/session-flow-o-planilla/"}, "lang": {"pt": "pt-BR", "en": "en", "es": "es-419"}, "sugestao": {"pt": {"texto": "Esta página também está em português.", "botao": "Ver em português", "fechar": "Fechar"}, "en": {"texto": "This page is also available in English.", "botao": "View in English", "fechar": "Close"}, "es": {"texto": "Esta página también está en español.", "botao": "Ver en español", "fechar": "Cerrar"}}}</script>
 </body>
 </html>
