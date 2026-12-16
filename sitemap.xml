@@ -281,8 +281,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/blog/"/>
   </url>
   <url>
+    <loc>https://getsessionflow.app/blog/session-flow-ou-planilha/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/session-flow-ou-planilha/"/>
+  </url>
+  <url>
     <loc>https://getsessionflow.app/blog/como-cobrar-aluno-de-personal-trainer/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/como-cobrar-aluno-de-personal-trainer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/how-to-bill-personal-training-clients/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/como-cobrar-a-alumnos-de-entrenamiento-personal/"/>
@@ -298,7 +303,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/blog/recibo-de-psicologo/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/recibo-de-psicologo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/superbill-for-therapists/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/recibo-de-honorarios-psicologo/"/>
@@ -306,7 +311,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/blog/controle-de-pagamento-de-pacientes/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/blog/controle-de-pagamento-de-pacientes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/blog/track-client-payments/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/blog/control-de-pagos-de-pacientes/"/>
