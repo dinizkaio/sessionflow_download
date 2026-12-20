@@ -49,6 +49,7 @@
 - [Política de Privacidade — Session Flow](https://getsessionflow.app/privacidade/)
 - [Termos de Uso da Nuvem — Session Flow](https://getsessionflow.app/termos/)
 - [Excluir a conta — Session Flow](https://getsessionflow.app/excluir-conta/)
+- [Regras da promoção — Session Flow](https://getsessionflow.app/regras-promocao/)
 
 ## English
 
@@ -93,6 +94,7 @@
 - [Privacy Policy — Session Flow](https://getsessionflow.app/en/privacy/)
 - [Cloud Terms of Use — Session Flow](https://getsessionflow.app/en/terms/)
 - [Delete your account — Session Flow](https://getsessionflow.app/en/delete-account/)
+- [Promotion Rules — Session Flow](https://getsessionflow.app/en/promotion-rules/)
 
 ## Español
 
@@ -137,3 +139,4 @@
 - [Política de Privacidad — Session Flow](https://getsessionflow.app/es/privacidad/)
 - [Términos de Uso de la Nube — Session Flow](https://getsessionflow.app/es/terminos/)
 - [Eliminar la cuenta — Session Flow](https://getsessionflow.app/es/eliminar-cuenta/)
+- [Reglas de la promoción — Session Flow](https://getsessionflow.app/es/reglas-promocion/)

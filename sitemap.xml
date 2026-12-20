@@ -266,7 +266,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/novidades/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/novidades/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/novedades/"/>
@@ -562,7 +562,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/en/whats-new/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/novidades/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/novedades/"/>
@@ -858,7 +858,7 @@
   </url>
   <url>
     <loc>https://getsessionflow.app/es/novedades/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/novidades/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/novedades/"/>
@@ -983,5 +983,29 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/delete-account/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/eliminar-cuenta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://getsessionflow.app/regras-promocao/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/regras-promocao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/promotion-rules/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/reglas-promocion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/promotion-rules/"/>
+  </url>
+  <url>
+    <loc>https://getsessionflow.app/en/promotion-rules/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/regras-promocao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/promotion-rules/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/reglas-promocion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/promotion-rules/"/>
+  </url>
+  <url>
+    <loc>https://getsessionflow.app/es/reglas-promocion/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getsessionflow.app/regras-promocao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getsessionflow.app/en/promotion-rules/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getsessionflow.app/es/reglas-promocion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getsessionflow.app/en/promotion-rules/"/>
   </url>
 </urlset>
